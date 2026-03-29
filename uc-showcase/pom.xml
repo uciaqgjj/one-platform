@@ -16,7 +16,7 @@
 	<artifactId>uc-showcase</artifactId>
 
 	<properties>
-		<neo4j.version>3.5.7</neo4j.version>
+		<neo4j.version>5.26.21</neo4j.version>
 	</properties>
 
 	<dependencyManagement>
